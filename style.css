@@ -1,0 +1,112 @@
+*{
+    padding: 0px;
+    margin:  0px;
+}
+body{
+    background:linear-gradient(rgb(79, 121, 169), rgb(58, 58, 85));
+   
+    width: 80%;
+    text-align: center;
+    margin: auto;
+    color: aliceblue;
+    font-family:Arial, Helvetica, sans-serif;
+    height: 100vh;
+}
+.head{
+   margin-top: 8px;
+}
+.head h2{
+    color: rgb(33, 233, 11);
+    margin-top: 20px;
+}
+.head p {
+    color: rgb(245, 205, 6);
+    margin-top: 3px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: 20px;
+}
+input{
+    width: 100%;
+    padding: 5px;
+    margin: 3px;
+    outline: none;
+    border-radius: 7px;
+    border: none;
+    background-color: black;
+    color: aliceblue;
+}
+input:focus{
+    background-color: rgb(38, 35, 35);
+    transform: scale(1.1);
+    
+}
+input::placeholder{
+    color: rgb(134, 136, 138);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.box{
+    display: flex;
+}
+#total::before{
+    content: 'Total: ';
+}
+#total{
+    background-color: red ;
+    padding: 5px;
+}
+button{
+    width: 100%;
+    padding: 5px;
+    border-radius: 7px;
+    outline: none;
+    border: none;
+    margin: 3px;
+    background-color: rgb(8, 244, 244);
+    transition: 1.1s;
+    cursor: pointer;
+}
+button:hover {
+  box-shadow: 
+    0 0 20px rgb(43, 83, 83),
+    0 0 5px rgb(4, 238, 226),
+    0 0 5px rgb(223, 7, 7),
+    0 0 20px rgb(3, 80, 245);
+    letter-spacing: 1.1svb;
+
+}
+button:active {
+  box-shadow: 0 0 5px #6210c6;
+}
+.serachblock{
+    display: flex;
+    justify-content: space-between;
+}
+table{
+    width: 100%;
+    padding: 3px;
+    border-collapse: collapse;
+    
+    
+}
+tbody{
+    text-align: center;
+    padding: 3px;
+   
+    
+}
+tbody button:hover{
+ letter-spacing: 0;   
+}
+
+tr:hover {
+  background-color: #0c0303;
+}
+tr:nth-child(even) {
+  background-color: #224c62;
+}
+#deleteall{
+    width: 100%;
+}
+
+
+

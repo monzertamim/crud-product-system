@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MonzerWebSide</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+   <div class="CRUDS">
+       <div class="head">
+            <h2>CRUDS</h2>
+            <P>Product Management System</P>
+
+
+
+
+
+
+
+
+       </div>
+
+       <div class="input">
+         <input type="text"  id="title" placeholder="Title">
+         <div class="box">
+            <input  onkeyup="getTotal()" type="number"  id="price" placeholder="price" required>
+            <input  onkeyup="getTotal()" type="number"  id="taxes" placeholder="Taxes">
+            <input  onkeyup="getTotal()" type="number"  id="ads" placeholder="ADS">
+            <input  onkeyup="getTotal()" type="number"  id="discound" placeholder="Discound">
+            <small id="total"></small>
+         </div>
+         <input type="number"  id="count" placeholder="Count">
+         <input type="text"  id="cateogry" placeholder="Cateogry">
+         <button id="sumit" >Cerate</button>
+         <input onkeyup="SerachData(this.value)" type="text"  id="serach" placeholder="Serach">
+            <div class="serachblock">
+                <button onclick="getSearchMood(this.id)" id="searchtital">Search By Tital</button>
+                <button onclick="getSearchMood(this.id)" id="searchcateogry">Search By Cateogry</button>
+                <pre></pre>
+            <div>
+            <div >
+            
+            </div>
+           
+         </div>
+       </div>
+
+
+
+        <div onclick="deleteall()" id="deleteall"></div>
+       <div class="output">
+        <table>
+           <tr>
+            <th>ID</th>
+            <th>TITLE</th>
+            <th>PRICE</th>
+            <th>TAXES</th>
+            <th>ADS</th>
+            <th>DISCOUND</th>
+            <th>CATEGORY</th>
+            <th>TOTAL</th>
+            <th>UPDATE</th>
+            <th>DELETE</th>
+           </tr>
+           <tbody id="tbody">
+             <tr>
+                <td></td>
+                
+             </tr> 
+
+
+
+
+        
+ 
+
+
+        </table>
+
+
+
+
+       </div>
+
+
+
+
+
+
+
+
+   </div>
+ 
+    
+
+
+
+
+
+    <script src="main.js"></script>
+</body>
+</html>
